@@ -1,5 +1,5 @@
 import math
-from collections import defaultdict, Counter
+from collections import deque, defaultdict, Counter
 from functools import lru_cache, reduce
 from itertools import combinations, groupby
 from z3 import Int, Optimize
