@@ -1,7 +1,7 @@
 import math
 from collections import deque, defaultdict, Counter
 from functools import lru_cache, reduce
-from itertools import combinations, groupby
+from itertools import combinations, groupby, product
 from z3 import Int, Optimize
 
 with open('xx.txt', 'r') as f:
