@@ -10,7 +10,7 @@ def solve(barcodes):
 			valid = True
 			# idea is to split padded barcode as a grid, where row size
 			# is instruction length. Then ensure each column only has
-			# on character, excluding the wildcards
+			# one character, excluding the wildcards
 			for j in range(i):
 				valid = valid and len(set(padded[k] for k in range(j, len(padded), i)) - set('?')) <= 1
 			if valid:
