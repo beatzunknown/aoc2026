@@ -4,7 +4,7 @@ from collections import deque, defaultdict, Counter
 from functools import lru_cache, reduce
 from itertools import groupby, product
 from itertools import permutations, combinations, combinations_with_replacement
-from z3 import Int, Optimize
+from z3 import Int, Real, Optimize, Solver
 
 with open('xx.txt', 'r') as f:
 	data = [l.rstrip() for l in f.readlines()]
