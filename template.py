@@ -1,5 +1,5 @@
 import math
-from operator import add, sub, mul, mod, pow, truediv, floordiv
+from operator import add, sub, mul, mod, pow, truediv, floordiv, lt, gt, eq
 from collections import deque, defaultdict, Counter
 from functools import lru_cache, reduce
 from itertools import groupby, product
